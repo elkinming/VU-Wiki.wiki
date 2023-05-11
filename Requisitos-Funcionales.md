@@ -1,6 +1,7 @@
 ## Requisitos Funcionales
 
 * Los residentes deben poder enviar invitaciones a visitantes por SMS
+* Las invitaciones deben tener un periodo de funcionamiento (Fecha activación - Fecha inactivación)
 * Los visitantes deben recibir un SMS con la invitación
 * Los visitantes presentar un código QR para ingresar.
 * El controlador debe poder tomar las fotos de entrada y abrir la puerta
