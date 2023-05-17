@@ -9,3 +9,7 @@
 * [Vista Funcional](Vista-Funcional)
 * [Vista de Despliegue](Vista-Despliegue)
 * [Vista de Información](Vista-Informacion)
+
+# Historias de Usuario
+* [Listado de Epicas](Listado-Epicas)
+* [Listado Detallado de HU](Listado-HU)
