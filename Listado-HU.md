@@ -82,17 +82,17 @@
 | HU1002: (Administrador) Consultar las invitaciones asociadas de una urbanización     | 8 h
 | HU1003: Consultar los detalles de una invitación     | 10 h
 
-## HU1100 Actividades Transversales    ( h)
+## HU1100 - Actividades Transversales  
 | HU | Estimado de Tiempo (Horas)| 
 | ----- | :-----: |
-| HU1101Gestión de Sprints del proyecto     |  h
-| HU1102Inicialización del proyecto de Backend Monolith     |  h
-| HU1103Inicialización del proyecto de Frontend Monolith     |  h
-| HU1104Inicialización del proyecto de Controller Monolith     |  h
-| HU1105Configuracion del servicio de AWS API Gateway     |  h
-|    |  h
-|    |  h
-|    |  h
-|    |  h
-|    |  h
-|    |  h
+| HU1101: Gestión de Sprints del proyecto     | 15 h
+| HU1102: Inicialización del proyecto de Backend Monolith     | 2 h
+| HU1103: Inicialización del proyecto de Frontend Monolith     | 2 h
+| HU1104: Inicialización del proyecto de Controller Monolith     | 2 h
+| HU1105: Configuración del servicio de AWS API Gateway     | 4 h
+| HU1106: Configuración del servicio de AWS EC2 para Frontend     | 4 h
+| HU1107: Configuración del servicio de AWS EC2 para Backend     | 4 h
+| HU1108: Configuración del servicio de AWS RDS para la base de datos     | 4 h
+| HU1109: Configuración del servicio de AWS S3 para almacenar las imágenes     | 4 h
+| HU1110: Configuración del servicio de AWS DNS para asociar el dominio de internet que va a tener la aplicación web     | 4 h
+| HU1111: Configuración del servicio de AWS SNS para el envío de SMS a los visitantes     | 4 h
